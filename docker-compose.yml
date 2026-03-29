@@ -1,0 +1,22 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - REDIS_ADDR=redis:6379
+      - PORT=8080
+      - WORKERS_COUNT=3
+      - DB_PATH=/data/reviews.db
+    volumes:
+      - db-data:/data
+    depends_on:
+      - redis
+
+volumes:
+  db-data:

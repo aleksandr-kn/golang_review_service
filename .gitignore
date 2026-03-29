@@ -1,0 +1,42 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+review-service
+
+# Test
+*.test
+*.out
+coverage.html
+
+# Vendor (if not committing vendor/)
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+
+# SQLite
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Debug
+__debug_bin*
+
+# Air (live reload)
+tmp/
